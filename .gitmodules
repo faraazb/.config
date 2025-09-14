@@ -1,0 +1,3 @@
+[submodule "nvim-vscode"]
+	path = nvim-vscode
+	url = https://github.com/faraazb/nvim-vscode
